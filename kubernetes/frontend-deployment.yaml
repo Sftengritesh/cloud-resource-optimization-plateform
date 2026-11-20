@@ -1,0 +1,38 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cloud-optimizer-frontend
+  labels:
+    app: cloud-optimizer
+    component: frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: cloud-optimizer
+      component: frontend
+  template:
+    metadata:
+      labels:
+        app: cloud-optimizer
+        component: frontend
+    spec:
+      containers:
+        - name: frontend
+          image: cloud-optimizer-frontend:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 80
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+            limits:
+              memory: "256Mi"
+              cpu: "250m"
+          livenessProbe:
+            httpGet:
+              path: /
+              port: 80
+            initialDelaySeconds: 10
+            periodSeconds: 20

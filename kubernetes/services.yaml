@@ -1,0 +1,33 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: backend-service
+  labels:
+    app: cloud-optimizer
+    component: backend
+spec:
+  type: ClusterIP
+  selector:
+    app: cloud-optimizer
+    component: backend
+  ports:
+    - protocol: TCP
+      port: 8000
+      targetPort: 8000
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend-service
+  labels:
+    app: cloud-optimizer
+    component: frontend
+spec:
+  type: LoadBalancer
+  selector:
+    app: cloud-optimizer
+    component: frontend
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80

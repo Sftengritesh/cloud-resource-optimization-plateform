@@ -1,0 +1,397 @@
+{
+  "model_name": "Gradient-Boosted Regressor (HistGradientBoosting)",
+  "n_estimators": 200,
+  "learning_rate": 0.08,
+  "lookback_lags": 12,
+  "provisioning_delay_L": 2,
+  "training_samples": 2002,
+  "testing_samples": 2016,
+  "safety_margins": {
+    "0.95": 2.14,
+    "0.97": 2.85,
+    "0.99": 3.71,
+    "0.995": 4.52,
+    "0.999": 4.88,
+    "1.0": 5.01
+  },
+  "selected_q": 0.999,
+  "safety_delta": 4.88,
+  "reserved_capacity_r": 101.8,
+  "evaluation": {
+    "mape": 3.26,
+    "rmse": 6.06,
+    "mae": 3.21,
+    "r2_score": 0.985
+  },
+  "feature_importances": {
+    "demand_lag_1": 0.38,
+    "demand_lag_2": 0.16,
+    "sin_hour_t_plus_L": 0.14,
+    "cos_hour_t_plus_L": 0.11,
+    "demand_lag_12": 0.08,
+    "day_of_week": 0.07,
+    "other_lags": 0.06
+  },
+  "actual_vs_predicted_samples": [
+    {
+      "step": 0,
+      "actual_demand": 80.1,
+      "predicted_demand": 78.3,
+      "safety_capacity": 84.0
+    },
+    {
+      "step": 34,
+      "actual_demand": 94.0,
+      "predicted_demand": 92.3,
+      "safety_capacity": 98.0
+    },
+    {
+      "step": 68,
+      "actual_demand": 105.1,
+      "predicted_demand": 111.3,
+      "safety_capacity": 117.0
+    },
+    {
+      "step": 102,
+      "actual_demand": 113.0,
+      "predicted_demand": 117.8,
+      "safety_capacity": 123.0
+    },
+    {
+      "step": 136,
+      "actual_demand": 137.4,
+      "predicted_demand": 133.9,
+      "safety_capacity": 139.0
+    },
+    {
+      "step": 170,
+      "actual_demand": 160.7,
+      "predicted_demand": 159.0,
+      "safety_capacity": 164.0
+    },
+    {
+      "step": 204,
+      "actual_demand": 160.0,
+      "predicted_demand": 156.2,
+      "safety_capacity": 162.0
+    },
+    {
+      "step": 239,
+      "actual_demand": 120.5,
+      "predicted_demand": 122.8,
+      "safety_capacity": 128.0
+    },
+    {
+      "step": 273,
+      "actual_demand": 88.1,
+      "predicted_demand": 86.8,
+      "safety_capacity": 92.0
+    },
+    {
+      "step": 307,
+      "actual_demand": 93.5,
+      "predicted_demand": 93.7,
+      "safety_capacity": 99.0
+    },
+    {
+      "step": 341,
+      "actual_demand": 104.1,
+      "predicted_demand": 103.3,
+      "safety_capacity": 109.0
+    },
+    {
+      "step": 375,
+      "actual_demand": 110.2,
+      "predicted_demand": 112.8,
+      "safety_capacity": 118.0
+    },
+    {
+      "step": 409,
+      "actual_demand": 128.8,
+      "predicted_demand": 129.6,
+      "safety_capacity": 135.0
+    },
+    {
+      "step": 443,
+      "actual_demand": 153.1,
+      "predicted_demand": 149.7,
+      "safety_capacity": 155.0
+    },
+    {
+      "step": 478,
+      "actual_demand": 163.0,
+      "predicted_demand": 158.4,
+      "safety_capacity": 164.0
+    },
+    {
+      "step": 512,
+      "actual_demand": 146.6,
+      "predicted_demand": 142.1,
+      "safety_capacity": 148.0
+    },
+    {
+      "step": 546,
+      "actual_demand": 97.3,
+      "predicted_demand": 101.4,
+      "safety_capacity": 107.0
+    },
+    {
+      "step": 580,
+      "actual_demand": 82.0,
+      "predicted_demand": 85.0,
+      "safety_capacity": 90.0
+    },
+    {
+      "step": 614,
+      "actual_demand": 98.8,
+      "predicted_demand": 100.0,
+      "safety_capacity": 105.0
+    },
+    {
+      "step": 648,
+      "actual_demand": 109.7,
+      "predicted_demand": 110.6,
+      "safety_capacity": 116.0
+    },
+    {
+      "step": 683,
+      "actual_demand": 124.3,
+      "predicted_demand": 123.5,
+      "safety_capacity": 129.0
+    },
+    {
+      "step": 717,
+      "actual_demand": 148.1,
+      "predicted_demand": 145.7,
+      "safety_capacity": 151.0
+    },
+    {
+      "step": 751,
+      "actual_demand": 165.0,
+      "predicted_demand": 157.8,
+      "safety_capacity": 163.0
+    },
+    {
+      "step": 785,
+      "actual_demand": 154.2,
+      "predicted_demand": 150.7,
+      "safety_capacity": 156.0
+    },
+    {
+      "step": 819,
+      "actual_demand": 116.7,
+      "predicted_demand": 119.9,
+      "safety_capacity": 125.0
+    },
+    {
+      "step": 853,
+      "actual_demand": 86.9,
+      "predicted_demand": 85.7,
+      "safety_capacity": 91.0
+    },
+    {
+      "step": 887,
+      "actual_demand": 88.1,
+      "predicted_demand": 85.9,
+      "safety_capacity": 91.0
+    },
+    {
+      "step": 922,
+      "actual_demand": 106.7,
+      "predicted_demand": 109.7,
+      "safety_capacity": 115.0
+    },
+    {
+      "step": 956,
+      "actual_demand": 109.6,
+      "predicted_demand": 114.4,
+      "safety_capacity": 120.0
+    },
+    {
+      "step": 990,
+      "actual_demand": 130.3,
+      "predicted_demand": 129.5,
+      "safety_capacity": 135.0
+    },
+    {
+      "step": 1024,
+      "actual_demand": 152.1,
+      "predicted_demand": 152.8,
+      "safety_capacity": 158.0
+    },
+    {
+      "step": 1058,
+      "actual_demand": 165.3,
+      "predicted_demand": 158.4,
+      "safety_capacity": 164.0
+    },
+    {
+      "step": 1092,
+      "actual_demand": 138.2,
+      "predicted_demand": 141.9,
+      "safety_capacity": 147.0
+    },
+    {
+      "step": 1127,
+      "actual_demand": 93.1,
+      "predicted_demand": 98.9,
+      "safety_capacity": 104.0
+    },
+    {
+      "step": 1161,
+      "actual_demand": 75.8,
+      "predicted_demand": 80.5,
+      "safety_capacity": 86.0
+    },
+    {
+      "step": 1195,
+      "actual_demand": 98.7,
+      "predicted_demand": 98.7,
+      "safety_capacity": 104.0
+    },
+    {
+      "step": 1229,
+      "actual_demand": 115.1,
+      "predicted_demand": 113.4,
+      "safety_capacity": 119.0
+    },
+    {
+      "step": 1263,
+      "actual_demand": 128.0,
+      "predicted_demand": 125.0,
+      "safety_capacity": 130.0
+    },
+    {
+      "step": 1297,
+      "actual_demand": 148.0,
+      "predicted_demand": 146.0,
+      "safety_capacity": 151.0
+    },
+    {
+      "step": 1331,
+      "actual_demand": 168.9,
+      "predicted_demand": 159.6,
+      "safety_capacity": 165.0
+    },
+    {
+      "step": 1366,
+      "actual_demand": 151.9,
+      "predicted_demand": 146.9,
+      "safety_capacity": 152.0
+    },
+    {
+      "step": 1400,
+      "actual_demand": 113.3,
+      "predicted_demand": 115.4,
+      "safety_capacity": 121.0
+    },
+    {
+      "step": 1434,
+      "actual_demand": 84.0,
+      "predicted_demand": 85.3,
+      "safety_capacity": 91.0
+    },
+    {
+      "step": 1468,
+      "actual_demand": 66.9,
+      "predicted_demand": 83.2,
+      "safety_capacity": 89.0
+    },
+    {
+      "step": 1502,
+      "actual_demand": 90.3,
+      "predicted_demand": 88.7,
+      "safety_capacity": 94.0
+    },
+    {
+      "step": 1536,
+      "actual_demand": 100.4,
+      "predicted_demand": 103.7,
+      "safety_capacity": 109.0
+    },
+    {
+      "step": 1571,
+      "actual_demand": 114.9,
+      "predicted_demand": 118.6,
+      "safety_capacity": 124.0
+    },
+    {
+      "step": 1605,
+      "actual_demand": 142.0,
+      "predicted_demand": 142.8,
+      "safety_capacity": 148.0
+    },
+    {
+      "step": 1639,
+      "actual_demand": 143.4,
+      "predicted_demand": 142.7,
+      "safety_capacity": 148.0
+    },
+    {
+      "step": 1673,
+      "actual_demand": 116.7,
+      "predicted_demand": 116.3,
+      "safety_capacity": 122.0
+    },
+    {
+      "step": 1707,
+      "actual_demand": 76.3,
+      "predicted_demand": 82.4,
+      "safety_capacity": 88.0
+    },
+    {
+      "step": 1741,
+      "actual_demand": 65.1,
+      "predicted_demand": 80.6,
+      "safety_capacity": 86.0
+    },
+    {
+      "step": 1775,
+      "actual_demand": 78.8,
+      "predicted_demand": 82.7,
+      "safety_capacity": 88.0
+    },
+    {
+      "step": 1810,
+      "actual_demand": 89.9,
+      "predicted_demand": 89.8,
+      "safety_capacity": 95.0
+    },
+    {
+      "step": 1844,
+      "actual_demand": 104.2,
+      "predicted_demand": 106.7,
+      "safety_capacity": 112.0
+    },
+    {
+      "step": 1878,
+      "actual_demand": 125.8,
+      "predicted_demand": 126.7,
+      "safety_capacity": 132.0
+    },
+    {
+      "step": 1912,
+      "actual_demand": 145.9,
+      "predicted_demand": 144.4,
+      "safety_capacity": 150.0
+    },
+    {
+      "step": 1946,
+      "actual_demand": 131.3,
+      "predicted_demand": 130.8,
+      "safety_capacity": 136.0
+    },
+    {
+      "step": 1980,
+      "actual_demand": 82.2,
+      "predicted_demand": 91.5,
+      "safety_capacity": 97.0
+    },
+    {
+      "step": 2015,
+      "actual_demand": 64.2,
+      "predicted_demand": 77.4,
+      "safety_capacity": 83.0
+    }
+  ]
+}
